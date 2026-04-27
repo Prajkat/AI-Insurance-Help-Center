@@ -1,0 +1,73 @@
+{
+  "topics": [
+    {
+      "id": "car-accident-claim",
+      "title": "Submit a car accident claim",
+      "summary": "Report incidents quickly and submit complete evidence.",
+      "details": [
+        "Ensure everyone is safe and call emergency services if needed.",
+        "Document the scene with photos, location, and contact details.",
+        "Notify your insurer through app, web, or hotline within the policy deadline.",
+        "Upload supporting documents like police report, photos, and repair estimate.",
+        "Track status in the claims portal and respond to adjuster requests promptly."
+      ],
+      "tags": ["car", "accident", "claim", "auto", "collision"]
+    },
+    {
+      "id": "deductible",
+      "title": "Understand deductible in your policy",
+      "summary": "Know what you pay before the insurer contributes.",
+      "details": [
+        "A deductible is the amount you pay out of pocket before coverage starts.",
+        "Higher deductibles often reduce monthly premiums but increase claim cost.",
+        "Deductibles can apply per claim or per policy year based on contract terms.",
+        "Some benefits may have no deductible depending on policy add-ons."
+      ],
+      "tags": ["deductible", "policy", "premium", "coverage"]
+    },
+    {
+      "id": "travel-luggage",
+      "title": "Lost luggage during travel",
+      "summary": "Check travel policy terms and claim with proof from airline.",
+      "details": [
+        "Review your coverage section for baggage loss, delay, and exclusions.",
+        "Get a Property Irregularity Report from the airline before leaving the airport.",
+        "Keep receipts for essentials purchased due to delayed or lost baggage.",
+        "Submit a claim with the airline report, boarding pass, and itemized list.",
+        "Compensation is subject to item limits and waiting periods."
+      ],
+      "tags": ["travel", "luggage", "baggage", "loss", "trip"]
+    },
+    {
+      "id": "claim-processing-time",
+      "title": "Claim processing timeline",
+      "summary": "Typical timelines and factors that affect payout speed.",
+      "details": [
+        "Simple claims can be finalized in a few business days.",
+        "Complex claims may require investigation and expert assessment.",
+        "Missing documents are the most common reason for delays.",
+        "You can speed up review by submitting complete and clear documents."
+      ],
+      "tags": ["claim", "processing", "timeline", "payout", "status"]
+    },
+    {
+      "id": "term-vs-whole-life",
+      "title": "Term vs whole life insurance",
+      "summary": "Compare cost, duration, and savings features.",
+      "details": [
+        "Term life covers a fixed period and is generally more affordable.",
+        "Whole life provides lifelong coverage with a cash value component.",
+        "Term suits temporary needs, while whole life supports long-term planning.",
+        "Review your goals, budget, and dependents before choosing."
+      ],
+      "tags": ["term", "whole life", "life insurance", "benefit", "cash value"]
+    }
+  ],
+  "sampleQuestions": [
+    "How do I submit a car accident claim?",
+    "What does deductible mean in my policy?",
+    "Am I covered if my luggage is lost during travel?",
+    "How long does it take to process a claim?",
+    "What is the difference between term and whole life insurance?"
+  ]
+}
